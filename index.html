@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Կոն-Իքս · Շինարարական ընկերություն</title>
+  <meta name="description" content="«Կոն-Իքս»-ն իրականացնում է բնակելի շենքերի շինարարություն, ճարտարապետական նախագծում և ինժեներական հաշվարկներ ողջ Հայաստանում՝ առաջին ուրվագծից մինչև բանալիների հանձնում։">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="Assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="Assets/favicon-48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="Assets/favicon-180.png">
+
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="page-wrapper">
+
+<!-- ═══════════════════════════════════════════ HEADER ═══════════════════════════════════════════ -->
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <a href="#top" class="header-logo">
+      <img src="Assets/Kon-Iqs-Logo.svg" alt="Կոն-Իքս" class="site-logo-img">
+    </a>
+    <nav class="navlinks">
+      <a href="#services">Ծառայություններ</a>
+      <a href="#projects">Նախագծեր</a>
+      <a href="#process">Փուլեր</a>
+      <a href="#why">Ինչո՞ւ մենք</a>
+      <a href="#careers">Աշխատատեղեր</a>
+      <a href="#contact">Կապ</a>
+    </nav>
+    <a href="tel:+37498228122" class="btn btn-primary btn-sm">Զանգահարել</a>
+
+    <!-- Mobile menu button -->
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Բացել մենյուն">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+
+  <!-- Mobile nav -->
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="#services">Ծառայություններ</a>
+    <a href="#projects">Նախագծեր</a>
+    <a href="#process">Փուլեր</a>
+    <a href="#why">Ինչո՞ւ մենք</a>
+    <a href="#careers">Աշխատատեղեր</a>
+    <a href="#contact">Կապ</a>
+    <a href="tel:+37498228122" class="btn btn-primary btn-sm" style="margin-top: 8px; justify-content: center;">Զանգահարել</a>
+  </nav>
+</header>
+
+<!-- ═══════════════════════════════════════════ SECOND FLOATING STICKY HEADER ═══════════════════════════════════════════ -->
+<header class="sticky-header" id="stickyHeader">
+  <div class="header-inner">
+    <a href="#top" class="header-logo">
+      <img src="Assets/Kon-Iqs-Logo.svg" alt="Կոն-Իքս" class="site-logo-img">
+    </a>
+    <nav class="navlinks">
+      <a href="#services">Ծառայություններ</a>
+      <a href="#projects">Նախագծեր</a>
+      <a href="#process">Փուլեր</a>
+      <a href="#why">Ինչո՞ւ մենք</a>
+      <a href="#careers">Աշխատատեղեր</a>
+      <a href="#contact">Կապ</a>
+    </nav>
+    <a href="tel:+37498228122" class="btn btn-primary btn-sm">Զանգահարել</a>
+
+    <!-- Mobile menu button -->
+    <button class="mobile-menu-btn" id="stickyMobileMenuBtn" aria-label="Բացել մենյուն">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+
+  <!-- Mobile nav -->
+  <nav class="mobile-nav" id="stickyMobileNav">
+    <a href="#services">Ծառայություններ</a>
+    <a href="#projects">Նախագծեր</a>
+    <a href="#process">Փուլեր</a>
+    <a href="#why">Ինչո՞ւ մենք</a>
+    <a href="#careers">Աշխատատեղեր</a>
+    <a href="#contact">Կապ</a>
+    <a href="tel:+37498228122" class="btn btn-primary btn-sm" style="margin-top: 8px; justify-content: center;">Զանգահարել</a>
+  </nav>
+</header>
+
+<!-- ═══════════════════════════════════════════ HERO ═══════════════════════════════════════════ -->
+<section class="hero-section">
+  <div class="hero-grid split">
+    <div class="hero-text reveal-up">
+      <h1 class="big">Շենքեր, որոնք նախագծվում և կառուցվում են<br>մեկ թիմի կողմից։</h1>
+      <p class="hero-desc">«Կոն-Իքս»-ն իրականացնում է բնակելի շենքերի, երկու ընտանիքի առանձնատների, ռեստորանների, ջրային վիլլաների և լողավազանային համալիրների նախագծումն ու շինարարությունը ողջ Հայաստանում՝ առաջին ուրվագծից մինչև բանալիների հանձնում։</p>
+      <div class="hero-buttons">
+        <a href="tel:+37498228122" class="btn btn-primary">Զանգահարել</a>
+        <a href="#projects" class="btn btn-outline">Տեսնել նախագծերը</a>
+      </div>
+    </div>
+    <div class="hero-image-wrap reveal-scale delay-200">
+      <img src="Assets/hero_image.webp" alt="Կոն-Իքս նախագիծ" class="hero-img">
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ VIDEO 01 ═══════════════════════════════════════════ -->
+<section class="video-section-1">
+  <div class="video-placeholder video-wide reveal-scale" style="background: none; border: none;">
+    <video src="Assets/hero_section_video.mp4" autoplay muted loop playsinline class="video-media" style="pointer-events: none;"></video>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ STATS ═══════════════════════════════════════════ -->
+<section class="stats-section">
+  <div class="stats-grid cols3">
+    <div class="stat reveal-up delay-100">
+      <div class="stat-number" data-target="120" data-suffix="+">0+</div>
+      <div class="stat-label">Ավարտված նախագիծ</div>
+    </div>
+    <div class="stat reveal-up delay-200">
+      <div class="stat-number" data-target="15" data-suffix="">0</div>
+      <div class="stat-label">Տարի շինարարության ոլորտում</div>
+    </div>
+    <div class="stat reveal-up delay-300">
+      <div class="stat-number" data-target="85" data-suffix=" հազ.">0 հազ.</div>
+      <div class="stat-label">Քառակուսի մետր հանձնված մակերես</div>
+    </div>
+    <div class="stat reveal-up delay-400">
+      <div class="stat-number" data-target="40" data-suffix="">0</div>
+      <div class="stat-label">Ինժեներներ և շինարարներ հաստիքում</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ SERVICES ═══════════════════════════════════════════ -->
+<section id="services" class="services-section">
+  <div class="section-header reveal-up">
+    <h2>Երեք ուղղություն, մեկ պայմանագիր</h2>
+    <p>Նախագծումը, ինժեներիան և շինարարությունն իրականացվում են մեկ հարկի տակ, ուստի գծագրերն ու իրականությունը երբեք չեն շեղվում։</p>
+  </div>
+  <div class="services-grid cols3">
+    <div class="service-card reveal-up delay-100">
+      <div class="service-image">
+        <img src="Assets/residential_construction.webp" alt="Բնակելի շինարարություն" class="card-img">
+      </div>
+      <div class="service-num">01</div>
+      <h3>Բնակելի և հասարակական շինարարություն</h3>
+      <p>Փոքր և բազմաբնակարան շենքեր, երկու ընտանիքի բնակելի տներ, ռեստորաններ, ջրային վիլլաներ և բացօթյա լողավազաններով համալիրներ՝ կառուցված ըստ ժամանակացույցի և որակի բարձրագույն նորմերի։</p>
+    </div>
+    <div class="service-card reveal-up delay-250">
+      <div class="service-image">
+        <img src="Assets/design_architecture.webp" alt="Նախագծում և ճարտարապետություն" class="card-img">
+      </div>
+      <div class="service-num">02</div>
+      <h3>Նախագծում և ճարտարապետություն</h3>
+      <p>Հայեցակարգ, հատակագծում և ամբողջական աշխատանքային գծագրեր՝ պատրաստ թույլտվությունների ստացման և կառուցման համար՝ առանց վերանախագծման կարիքի։</p>
+    </div>
+    <div class="service-card reveal-up delay-400">
+      <div class="service-image">
+        <img src="Assets/Engineering and design work.webp" alt="Ինժեներական և կոնստրուկտորական աշխատանքներ" class="card-img">
+      </div>
+      <div class="service-num">03</div>
+      <h3>Ինժեներական և կոնստրուկտորական աշխատանքներ</h3>
+      <p>Բեռնվածության հաշվարկներ, սեյսմակայունության նախագծում և ամրանավորման մանրամասնում՝ ՀՀ շինարարական նորմերին համապատասխան։</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ PROJECTS ═══════════════════════════════════════════ -->
+<section id="projects" class="projects-section">
+  <div class="projects-inner">
+    <div class="section-header reveal-up">
+      <h2>Ընտրված նախագծեր</h2>
+    </div>
+    <div class="projects-gallery gal">
+      <div class="gal-item gal-featured reveal-scale delay-100">
+        <img src="Assets/project_img_1.webp" alt="Նախագիծ 1" class="gal-img">
+      </div>
+      <div class="gal-item gal-small-1 reveal-scale delay-200">
+        <img src="Assets/project_img_2.webp" alt="Նախագիծ 2" class="gal-img">
+      </div>
+      <div class="gal-item gal-small-2 reveal-scale delay-300">
+        <img src="Assets/project_img_4.webp" alt="Նախագիծ 3" class="gal-img">
+      </div>
+      <div class="gal-item gal-small-3 reveal-scale delay-400">
+        <img src="Assets/project_img_3.webp" alt="Նախագիծ 4" class="gal-img">
+      </div>
+      <div class="gal-item gal-small-4 reveal-scale delay-500">
+        <img src="Assets/project_img_5.webp" alt="Նախագիծ 5" class="gal-img">
+      </div>
+      <div class="gal-item gal-text galtext reveal-up delay-300">
+        <h3>Կառուցված ողջ Հայաստանում</h3>
+        <p>Բնակելի շենքերից, երկու ընտանիքի առանձնատներից և ջրային վիլլաներից մինչև ռեստորաններ ու բացօթյա լողավազաններով համալիրներ․ մեր յուրաքանչյուր նախագիծ նախագծվել, հաշվարկվել և կառուցվել է մեր սեփական թիմի կողմից։</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ PROCESS TIMELINE ═══════════════════════════════════════════ -->
+<section id="process" class="process-section">
+  <h2 class="process-title">Ինչպե՞ս ենք աշխատում</h2>
+  <div class="timeline tl">
+    <div class="timeline-line tlline"></div>
+    <div class="timeline-fill" id="timelineFill"></div>
+
+    <!-- Step 1 -->
+    <div class="tl-row tlrow">
+      <div class="tl-text tltext tl-text-right">
+        <div class="tl-num">01</div>
+        <h3>Տեղազննում և առաջադրանքի կազմում</h3>
+        <p>Այցելում ենք հողամաս կամ շինություն, ուսումնասիրում Ձեր պահանջները և տալիս ազնիվ նախնական գնահատական։</p>
+      </div>
+      <div class="tl-dot tldot">
+        <div class="dot"></div>
+      </div>
+      <div class="tl-img tlimg">
+        <img src="Assets/site_visit_briefing.webp" alt="Տեղազննում" class="tl-media">
+      </div>
+    </div>
+
+    <!-- Step 2 -->
+    <div class="tl-row tlrow">
+      <div class="tl-img tlimg">
+        <img src="Assets/design_cost_estimation.webp" alt="Նախագծում և նախահաշիվ" class="tl-media">
+      </div>
+      <div class="tl-dot tldot">
+        <div class="dot"></div>
+      </div>
+      <div class="tl-text tltext tl-text-left">
+        <div class="tl-num">02</div>
+        <h3>Նախագծում և նախահաշիվ</h3>
+        <p>Գծագրեր, նյութեր և կետ առ կետ համաձայնեցված բյուջե՝ նախքան որևէ պատվեր կատարելը։</p>
+      </div>
+    </div>
+
+    <!-- Step 3 -->
+    <div class="tl-row tlrow">
+      <div class="tl-text tltext tl-text-right">
+        <div class="tl-num">03</div>
+        <h3>Թույլտվություններ և նախապատրաստում</h3>
+        <p>Իրականացնում ենք համաձայնեցումներն ու փաստաթղթավորումը, պատվիրում նյութերը և մոբիլիզացնում շինարարական թիմը։</p>
+      </div>
+      <div class="tl-dot tldot">
+        <div class="dot"></div>
+      </div>
+      <div class="tl-img tlimg">
+        <img src="Assets/permits_preparation.webp" alt="Թույլտվություններ" class="tl-media">
+      </div>
+    </div>
+
+    <!-- Step 4 -->
+    <div class="tl-row tlrow">
+      <div class="tl-img tlimg">
+        <img src="Assets/construction.webp" alt="Շինարարություն" class="tl-media">
+      </div>
+      <div class="tl-dot tldot">
+        <div class="dot"></div>
+      </div>
+      <div class="tl-text tltext tl-text-left">
+        <div class="tl-num">04</div>
+        <h3>Շինարարություն</h3>
+        <p>Մեր սեփական մասնագետները կառուցում են ըստ գծագրերի՝ տրամադրելով շաբաթական հաշվետվություններ և լուսանկարներ։</p>
+      </div>
+    </div>
+
+    <!-- Step 5 -->
+    <div class="tl-row tlrow">
+      <div class="tl-text tltext tl-text-right">
+        <div class="tl-num">05</div>
+        <h3>Հանձնում</h3>
+        <p>Վերջնական ստուգատես, ամբողջական փաստաթղթավորում և երաշխիք կատարված աշխատանքների համար։</p>
+      </div>
+      <div class="tl-dot tldot">
+        <div class="dot"></div>
+      </div>
+      <div class="tl-img tlimg">
+        <img src="Assets/handover.webp" alt="Հանձնում" class="tl-media">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ VIDEO 02 ═══════════════════════════════════════════ -->
+<section class="video-section-2">
+  <div class="video-2-grid split">
+    <div class="video-2-text reveal-left">
+      <h2>Տեսեք, թե ինչպես է նախագիծը գծագրից հասնում վերջնական հանձնման</h2>
+      <p>Կարճ ֆիլմ՝ նկարահանված մեր շինհրապարակներում․</p>
+      <a href="tel:+37498228122" class="btn btn-primary">Զանգահարել</a>
+    </div>
+    <div class="video-placeholder video-square reveal-right delay-200" style="background: none; border: none;">
+      <video src="Assets/video_2.mp4" controls poster="Assets/construction.webp" playsinline class="video-media"></video>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ WHY US ═══════════════════════════════════════════ -->
+<section id="why" class="why-section">
+  <h2 class="reveal-up">Ինչո՞ւ են հաճախորդներն ընտրում մեզ</h2>
+  <div class="why-grid cols3">
+    <div class="why-card reveal-up delay-100">
+      <span class="material-symbols-outlined why-icon">description</span>
+      <h3>Ֆիքսված պայմանագիր, ֆիքսված ծավալ</h3>
+      <p>Յուրաքանչյուր աշխատանք իրականացվում է գրավոր պայմանագրով՝ հստակ ժամկետներով, գներով և պարտավորություններով։</p>
+    </div>
+    <div class="why-card reveal-up delay-200">
+      <span class="material-symbols-outlined why-icon">verified</span>
+      <h3>Լիցենզավորված և համապատասխան</h3>
+      <p>Աշխատանքներն իրականացվում են Հայաստանի գործող շինարարական նորմերին և թույլտվությունների ընթացակարգերին համապատասխան։</p>
+    </div>
+    <div class="why-card reveal-up delay-300">
+      <span class="material-symbols-outlined why-icon">engineering</span>
+      <h3>Մեր սեփական թիմերը</h3>
+      <p>Առանց անհայտ ենթակապալառուների շղթայի․ Ձեր շինհրապարակում աշխատող մարդիկ մեր ընկերության աշխատակիցներն են։</p>
+    </div>
+    <div class="why-card reveal-up delay-150">
+      <span class="material-symbols-outlined why-icon">insights</span>
+      <h3>Շաբաթական հաշվետվություն</h3>
+      <p>Լուսանկարներ, ընթացք և ծախսեր՝ ուղարկվող ամեն շաբաթ, անկախ նրանից՝ Երևանում եք, թե արտերկրում։</p>
+    </div>
+    <div class="why-card reveal-up delay-250">
+      <span class="material-symbols-outlined why-icon">folder_open</span>
+      <h3>Ամբողջական փաստաթղթավորում</h3>
+      <p>Գծագրեր, թույլտվություններ և կատարողական փաստաթղթեր, որոնք աշխատանքների ավարտին հանձնվում են ամբողջական փաթեթով։</p>
+    </div>
+    <div class="why-card reveal-up delay-350">
+      <span class="material-symbols-outlined why-icon">shield</span>
+      <h3>Երաշխիք հանձնումից հետո</h3>
+      <p>Մենք հասանելի ենք մնում բանալիների հանձնումից հետո և պատասխանատու ենք կատարված աշխատանքի համար։</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ TESTIMONIALS ═══════════════════════════════════════════ -->
+<section class="testimonials-section">
+  <h2 class="reveal-up">Ի՞նչ են ասում մեր հաճախորդները</h2>
+  <div class="testimonials-slider reveal-up">
+    <button class="slider-arrow slider-prev" id="testimPrev" aria-label="Previous">
+      <span class="material-symbols-outlined">chevron_left</span>
+    </button>
+    <div class="slider-viewport">
+      <div class="slider-track" id="testimonialTrack">
+        <!-- Slide 1 -->
+        <div class="slider-slide">
+          <figure class="testimonial-card">
+            <blockquote>«Պահպանեցին նախահաշիվն ու ժամանակացույցը։ Ամեն շաբաթ հստակ գիտեինք, թե ինչ է կատարվել։»</blockquote>
+      <figcaption>
+        <img src="Assets/reviewer_1.webp" alt="Հաճախորդ 1" class="testimonial-avatar-img">
+        <div>
+          <div class="testimonial-name">Հաճախորդ</div>
+          <div class="testimonial-role">Առանձնատուն · Երևան</div>
+        </div>
+      </figcaption>
+          </figure>
+          <figure class="testimonial-card">
+            <blockquote>«Նախագծող թիմն ու շինարարները նույն ընկերությունից էին, ուստի գծագրի և շինհրապարակի միջև որևէ բան չկորավ։»</blockquote>
+      <figcaption>
+        <img src="Assets/reviewer_2.webp" alt="Հաճախորդ 2" class="testimonial-avatar-img">
+        <div>
+          <div class="testimonial-name">Հաճախորդ</div>
+          <div class="testimonial-role">Բազմաբնակարան շենք · Աբովյան</div>
+        </div>
+      </figcaption>
+          </figure>
+          <figure class="testimonial-card">
+            <blockquote>«Շինարարության մեծ մասի ընթացքում արտերկրում էինք, բայց ամբողջ ընթացքում զգում էինք լիարժեք վերահսկողություն։»</blockquote>
+      <figcaption>
+        <img src="Assets/reviewer_3.webp" alt="Հաճախորդ 3" class="testimonial-avatar-img">
+        <div>
+          <div class="testimonial-name">Հաճախորդ</div>
+          <div class="testimonial-role">Վերանորոգում · Գյումրի</div>
+        </div>
+      </figcaption>
+          </figure>
+        </div>
+        <!-- Slide 2 -->
+        <div class="slider-slide">
+          <figure class="testimonial-card">
+            <blockquote>«Առանձնատան շինարարությունը սկսեցինք զրոյից։ Թիմն անմիջապես ներգրավվեց աշխատանքներին։»</blockquote>
+            <figcaption>
+              <img src="Assets/reviewer_4.webp" alt="Հաճախորդ 4" class="testimonial-avatar-img">
+              <div>
+                <div class="testimonial-name">Հաճախորդ</div>
+                <div class="testimonial-role">Ջրային վիլլա · Սևան</div>
+              </div>
+            </figcaption>
+          </figure>
+          <figure class="testimonial-card">
+            <blockquote>«Ամեն օր տեսնում էինք, թե ինչ է կատարվում․ նախահաշվի հարցում լիարժեք թափանցիկություն կար։»</blockquote>
+            <figcaption>
+              <img src="Assets/reviewer_5.webp" alt="Հաճախորդ 5" class="testimonial-avatar-img">
+              <div>
+                <div class="testimonial-name">Հաճախորդ</div>
+                <div class="testimonial-role">Ռեստորան · Երևան</div>
+              </div>
+            </figcaption>
+          </figure>
+          <figure class="testimonial-card">
+            <blockquote>«Նախահաշիվը չգերազանցեցին, և ամեն ինչ կառուցեցին համաձայնեցված նախագծին համապատասխան։»</blockquote>
+            <figcaption>
+              <img src="Assets/reviewer_6.webp" alt="Հաճախորդ 6" class="testimonial-avatar-img">
+              <div>
+                <div class="testimonial-name">Հաճախորդ</div>
+                <div class="testimonial-role">Բնակելի շենք · Եղեգնաձոր</div>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+    <button class="slider-arrow slider-next" id="testimNext" aria-label="Next">
+      <span class="material-symbols-outlined">chevron_right</span>
+    </button>
+  </div>
+  <div class="slider-pagination" id="testimonialDots">
+    <button class="slider-dot active" data-index="0"></button>
+    <button class="slider-dot" data-index="1"></button>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ CAREERS ═══════════════════════════════════════════ -->
+<section id="careers" class="careers-section">
+  <div class="careers-inner reveal-scale">
+    <h2>Աշխատանքի ենք հրավիրում ինժեներների, աշխղեկների և հարդարողների</h2>
+    <p>Պաշտոնական աշխատանք, կայուն նախագծեր Երևանում և հարակից տարածքներում, ուսուցում շինհրապարակում։ Ուղարկեք Ձեր ինքնակենսագրականը (CV), և մենք կկապնվենք Ձեզ հետ։</p>
+    <a href="tel:+37498228122" class="btn btn-white">Զանգահարել</a>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ CONTACT ═══════════════════════════════════════════ -->
+<section id="contact" class="contact-section">
+  <div class="contact-grid split">
+    <div class="contact-info reveal-left">
+      <h2>Ստանալ անվճար նախահաշիվ</h2>
+      <p class="contact-desc">Զանգահարեք մեզ, մենք կպատասխանենք Ձեր հարցերին և կկազմակերպենք այցելություն շինհրապարակ։</p>
+      <div class="contact-details">
+        <div class="contact-item">
+          <div class="contact-label">Հեռախոս</div>
+          <a href="tel:+37498228122" class="contact-value contact-value-lg">+374 98-228-122</a>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Էլ․ փոստ</div>
+          <a href="mailto:m.a.vardanyan@mail.ru" class="contact-value">m.a.vardanyan@mail.ru</a>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Գրասենյակ</div>
+          <p class="contact-value">ք․ Երևան, Էրեբունի, Սասունցի Դավթի փ․ 70/4<br>Երկ–Շբթ · 09:00 – 19:00</p>
+        </div>
+      </div>
+      <a href="tel:+37498228122" class="btn btn-primary contact-cta">Զանգահարել</a>
+    </div>
+    <div class="map-placeholder reveal-right delay-200">
+      <iframe src="https://maps.google.com/maps?q=70/4%20Sasuntsi%20Davti%20St,%20Yerevan,%20Armenia&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google Maps - Sasuntsi Davti St. 70/4, Yerevan"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ FOOTER ═══════════════════════════════════════════ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 Կոն-Իքս · Բոլոր իրավունքները պաշտպանված են</span>
+  </div>
+</footer>
+
+</div>
+
+<script>
+  // Mobile menu toggle
+  const menuBtn = document.getElementById('mobileMenuBtn');
+  const mobileNav = document.getElementById('mobileNav');
+  
+  menuBtn.addEventListener('click', function() {
+    menuBtn.classList.toggle('active');
+    mobileNav.classList.toggle('open');
+  });
+
+  // Close mobile nav on link click
+  mobileNav.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      menuBtn.classList.remove('active');
+      mobileNav.classList.remove('open');
+    });
+  });
+
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  // ═══════════════════════════════════════════
+  // TIMELINE SCROLL ANIMATION
+  // ═══════════════════════════════════════════
+  (function() {
+    const timeline = document.querySelector('.timeline');
+    const fill = document.getElementById('timelineFill');
+    const dots = document.querySelectorAll('.tl-dot .dot');
+    const tlLine = document.querySelector('.timeline-line');
+
+    if (!timeline || !fill || !dots.length || !tlLine) return;
+
+    // Trigger point: how far down the viewport the "scanner" sits (0.55 = 55% from top)
+    const TRIGGER = 0.55;
+
+    let ticking = false;
+
+    function updateTimeline() {
+      const timelineRect = timeline.getBoundingClientRect();
+      const lineStyle = getComputedStyle(tlLine);
+      const lineTopOffset = parseInt(lineStyle.top, 10) || 20;
+
+      // The scan line position in the page
+      const scanY = window.innerHeight * TRIGGER;
+
+      // How far the scan line is into the timeline (relative to timeline top + line offset)
+      const lineStartY = timelineRect.top + lineTopOffset;
+      const lineEndY = timelineRect.bottom - lineTopOffset;
+      const lineHeight = lineEndY - lineStartY;
+
+      // Calculate fill progress (0 to lineHeight)
+      let fillHeight = scanY - lineStartY;
+      fillHeight = Math.max(0, Math.min(fillHeight, lineHeight));
+
+      fill.style.height = fillHeight + 'px';
+
+      // Check each dot
+      dots.forEach(function(dot) {
+        const dotRect = dot.getBoundingClientRect();
+        // Center of the dot relative to the page
+        const dotCenterY = dotRect.top + dotRect.height / 2;
+
+        if (scanY >= dotCenterY) {
+          dot.classList.add('active');
+        } else {
+          dot.classList.remove('active');
+        }
+      });
+
+      ticking = false;
+    }
+
+    function onScroll() {
+      if (!ticking) {
+        requestAnimationFrame(updateTimeline);
+        ticking = true;
+      }
+    }
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+
+    // Initial call
+    updateTimeline();
+  })();
+
+  // ═══════════════════════════════════════════
+  // STATS COUNTER ANIMATION
+  // ═══════════════════════════════════════════
+  (function() {
+    const statsSection = document.querySelector('.stats-section');
+    const statNumbers = document.querySelectorAll('.stat-number');
+
+    if (!statsSection || !statNumbers.length) return;
+
+    let animated = false;
+
+    function animateCounters() {
+      if (animated) return;
+      animated = true;
+
+      const DURATION = 1800; // 1.8 seconds
+
+      statNumbers.forEach(function(el) {
+        const target = parseInt(el.getAttribute('data-target'), 10) || 0;
+        const suffix = el.getAttribute('data-suffix') || '';
+        const startTime = performance.now();
+
+        function updateCount(currentTime) {
+          const elapsed = currentTime - startTime;
+          const progress = Math.min(elapsed / DURATION, 1);
+
+          // Ease-out cubic formula for smooth slowdown at the end
+          const easeOut = 1 - Math.pow(1 - progress, 3);
+          const currentVal = Math.floor(easeOut * target);
+
+          el.textContent = currentVal + suffix;
+
+          if (progress < 1) {
+            requestAnimationFrame(updateCount);
+          } else {
+            el.textContent = target + suffix;
+          }
+        }
+
+        requestAnimationFrame(updateCount);
+      });
+    }
+
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            animateCounters();
+            observer.disconnect();
+          }
+        });
+      }, { threshold: 0.25 });
+
+      observer.observe(statsSection);
+    } else {
+      // Fallback if IntersectionObserver not supported
+      animateCounters();
+    }
+  })();
+
+  // ═══════════════════════════════════════════
+  // SECOND STICKY HEADER TRIGGER (SCROLL > 120px)
+  // ═══════════════════════════════════════════
+  (function() {
+    const stickyHeader = document.getElementById('stickyHeader');
+    const stickyMenuBtn = document.getElementById('stickyMobileMenuBtn');
+    const stickyMobileNav = document.getElementById('stickyMobileNav');
+
+    if (stickyMenuBtn && stickyMobileNav) {
+      stickyMenuBtn.addEventListener('click', function() {
+        stickyMenuBtn.classList.toggle('active');
+        stickyMobileNav.classList.toggle('open');
+      });
+
+      stickyMobileNav.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          stickyMenuBtn.classList.remove('active');
+          stickyMobileNav.classList.remove('open');
+        });
+      });
+    }
+
+    if (!stickyHeader) return;
+
+    let ticking = false;
+    const SCROLL_THRESHOLD = 120; // Trigger after scrolling just 120px
+
+    function checkHeaderScroll() {
+      if (window.scrollY > SCROLL_THRESHOLD) {
+        stickyHeader.classList.add('is-visible');
+      } else {
+        stickyHeader.classList.remove('is-visible');
+        if (stickyMobileNav) stickyMobileNav.classList.remove('open');
+        if (stickyMenuBtn) stickyMenuBtn.classList.remove('active');
+      }
+      ticking = false;
+    }
+
+    window.addEventListener('scroll', function() {
+      if (!ticking) {
+        requestAnimationFrame(checkHeaderScroll);
+        ticking = true;
+      }
+    }, { passive: true });
+
+    // Initial check
+    checkHeaderScroll();
+  })();
+
+  // ═══════════════════════════════════════════
+  // GENERAL SCROLL REVEAL OBSERVER
+  // ═══════════════════════════════════════════
+  (function() {
+    const reveals = document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right, .reveal-scale');
+    if (!reveals.length) return;
+
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.12,
+        rootMargin: '0px 0px -40px 0px'
+      });
+
+      reveals.forEach(function(el) {
+        observer.observe(el);
+      });
+    } else {
+      // Fallback
+      reveals.forEach(function(el) {
+        el.classList.add('revealed');
+      });
+    }
+  })();
+
+  // ═══════════════════════════════════════════
+  // TESTIMONIALS SLIDER
+  // ═══════════════════════════════════════════
+  (function() {
+    var track = document.getElementById('testimonialTrack');
+    var prevBtn = document.getElementById('testimPrev');
+    var nextBtn = document.getElementById('testimNext');
+    var dotsContainer = document.getElementById('testimonialDots');
+
+    if (!track || !prevBtn || !nextBtn || !dotsContainer) return;
+
+    var slides = track.querySelectorAll('.slider-slide');
+    var dots = dotsContainer.querySelectorAll('.slider-dot');
+    var current = 0;
+    var total = slides.length;
+
+    function goTo(index) {
+      if (index < 0) index = total - 1;
+      if (index >= total) index = 0;
+      current = index;
+      track.style.transform = 'translateX(-' + (current * 100) + '%)';
+
+      dots.forEach(function(dot, i) {
+        dot.classList.toggle('active', i === current);
+      });
+    }
+
+    prevBtn.addEventListener('click', function() {
+      goTo(current - 1);
+    });
+
+    nextBtn.addEventListener('click', function() {
+      goTo(current + 1);
+    });
+
+    dots.forEach(function(dot) {
+      dot.addEventListener('click', function() {
+        goTo(parseInt(dot.getAttribute('data-index'), 10));
+      });
+    });
+
+    // Optional: auto-advance every 6 seconds
+    var autoTimer = setInterval(function() {
+      goTo(current + 1);
+    }, 6000);
+
+    // Pause auto-advance on hover
+    var sliderEl = track.closest('.testimonials-slider');
+    if (sliderEl) {
+      sliderEl.addEventListener('mouseenter', function() {
+        clearInterval(autoTimer);
+      });
+      sliderEl.addEventListener('mouseleave', function() {
+        autoTimer = setInterval(function() {
+          goTo(current + 1);
+        }, 6000);
+      });
+    }
+  })();
+</script>
+
+</body>
+</html>
