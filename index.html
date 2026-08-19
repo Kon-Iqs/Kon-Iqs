@@ -345,9 +345,6 @@
 <section class="testimonials-section">
   <h2 class="reveal-up">Ի՞նչ են ասում մեր հաճախորդները</h2>
   <div class="testimonials-slider reveal-up">
-    <button class="slider-arrow slider-prev" id="testimPrev" aria-label="Previous">
-      <span class="material-symbols-outlined">chevron_left</span>
-    </button>
     <div class="slider-viewport">
       <div class="slider-track" id="testimonialTrack">
         <!-- Slide 1 -->
@@ -430,13 +427,15 @@
         </div>
       </div>
     </div>
-    <button class="slider-arrow slider-next" id="testimNext" aria-label="Next">
-      <span class="material-symbols-outlined">chevron_right</span>
-    </button>
-  </div>
-  <div class="slider-pagination" id="testimonialDots">
-    <button class="slider-dot active" data-index="0"></button>
-    <button class="slider-dot" data-index="1"></button>
+    <div class="slider-controls">
+      <button class="slider-arrow slider-prev" id="testimPrev" aria-label="Previous">
+        <span class="material-symbols-outlined">chevron_left</span>
+      </button>
+      <div class="slider-pagination" id="testimonialDots"></div>
+      <button class="slider-arrow slider-next" id="testimNext" aria-label="Next">
+        <span class="material-symbols-outlined">chevron_right</span>
+      </button>
+    </div>
   </div>
 </section>
 
