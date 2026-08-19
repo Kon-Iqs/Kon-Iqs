@@ -354,36 +354,42 @@
         <div class="slider-slide">
           <figure class="testimonial-card">
             <blockquote>«Պահպանեցին նախահաշիվն ու ժամանակացույցը։ Ամեն շաբաթ հստակ գիտեինք, թե ինչ է կատարվել։»</blockquote>
-      <figcaption>
-        <img src="Assets/reviewer_1.webp" alt="Հաճախորդ 1" class="testimonial-avatar-img">
-        <div>
-          <div class="testimonial-name">Հաճախորդ</div>
-          <div class="testimonial-role">Առանձնատուն · Երևան</div>
-        </div>
-      </figcaption>
-          </figure>
-          <figure class="testimonial-card">
-            <blockquote>«Նախագծող թիմն ու շինարարները նույն ընկերությունից էին, ուստի գծագրի և շինհրապարակի միջև որևէ բան չկորավ։»</blockquote>
-      <figcaption>
-        <img src="Assets/reviewer_2.webp" alt="Հաճախորդ 2" class="testimonial-avatar-img">
-        <div>
-          <div class="testimonial-name">Հաճախորդ</div>
-          <div class="testimonial-role">Բազմաբնակարան շենք · Աբովյան</div>
-        </div>
-      </figcaption>
-          </figure>
-          <figure class="testimonial-card">
-            <blockquote>«Շինարարության մեծ մասի ընթացքում արտերկրում էինք, բայց ամբողջ ընթացքում զգում էինք լիարժեք վերահսկողություն։»</blockquote>
-      <figcaption>
-        <img src="Assets/reviewer_3.webp" alt="Հաճախորդ 3" class="testimonial-avatar-img">
-        <div>
-          <div class="testimonial-name">Հաճախորդ</div>
-          <div class="testimonial-role">Վերանորոգում · Գյումրի</div>
-        </div>
-      </figcaption>
+            <figcaption>
+              <img src="Assets/reviewer_1.webp" alt="Հաճախորդ 1" class="testimonial-avatar-img">
+              <div>
+                <div class="testimonial-name">Հաճախորդ</div>
+                <div class="testimonial-role">Առանձնատուն · Երևան</div>
+              </div>
+            </figcaption>
           </figure>
         </div>
         <!-- Slide 2 -->
+        <div class="slider-slide">
+          <figure class="testimonial-card">
+            <blockquote>«Նախագծող թիմն ու շինարարները նույն ընկերությունից էին, ուստի գծագրի և շինհրապարակի միջև որևէ բան չկորավ։»</blockquote>
+            <figcaption>
+              <img src="Assets/reviewer_2.webp" alt="Հաճախորդ 2" class="testimonial-avatar-img">
+              <div>
+                <div class="testimonial-name">Հաճախորդ</div>
+                <div class="testimonial-role">Բազմաբնակարան շենք · Աբովյան</div>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+        <!-- Slide 3 -->
+        <div class="slider-slide">
+          <figure class="testimonial-card">
+            <blockquote>«Շինարարության մեծ մասի ընթացքում արտերկրում էինք, բայց ամբողջ ընթացքում զգում էինք լիարժեք վերահսկողություն։»</blockquote>
+            <figcaption>
+              <img src="Assets/reviewer_3.webp" alt="Հաճախորդ 3" class="testimonial-avatar-img">
+              <div>
+                <div class="testimonial-name">Հաճախորդ</div>
+                <div class="testimonial-role">Վերանորոգում · Գյումրի</div>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+        <!-- Slide 4 -->
         <div class="slider-slide">
           <figure class="testimonial-card">
             <blockquote>«Առանձնատան շինարարությունը սկսեցինք զրոյից։ Թիմն անմիջապես ներգրավվեց աշխատանքներին։»</blockquote>
@@ -395,6 +401,9 @@
               </div>
             </figcaption>
           </figure>
+        </div>
+        <!-- Slide 5 -->
+        <div class="slider-slide">
           <figure class="testimonial-card">
             <blockquote>«Ամեն օր տեսնում էինք, թե ինչ է կատարվում․ նախահաշվի հարցում լիարժեք թափանցիկություն կար։»</blockquote>
             <figcaption>
@@ -405,6 +414,9 @@
               </div>
             </figcaption>
           </figure>
+        </div>
+        <!-- Slide 6 -->
+        <div class="slider-slide">
           <figure class="testimonial-card">
             <blockquote>«Նախահաշիվը չգերազանցեցին, և ամեն ինչ կառուցեցին համաձայնեցված նախագծին համապատասխան։»</blockquote>
             <figcaption>
@@ -454,7 +466,7 @@
         </div>
         <div class="contact-item">
           <div class="contact-label">Գրասենյակ</div>
-          <p class="contact-value">ք․ Երևան, Էրեբունի, Սասունցի Դավթի փ․ 70/4<br>Երկ–Շբթ · 09:00 – 19:00</p>
+          <p class="contact-value">ք․ Երևան, Էրեբունի, Սասունցի Դավթի փ․ 70/4</p>
         </div>
       </div>
       <a href="tel:+37498099164" class="btn btn-primary contact-cta">Զանգահարել</a>
@@ -475,22 +487,36 @@
 </div>
 
 <script>
-  // Mobile menu toggle
+  // Mobile menu toggle & body scroll lock
   const menuBtn = document.getElementById('mobileMenuBtn');
   const mobileNav = document.getElementById('mobileNav');
+  const stickyNav = document.getElementById('stickyMobileNav');
   
-  menuBtn.addEventListener('click', function() {
-    menuBtn.classList.toggle('active');
-    mobileNav.classList.toggle('open');
-  });
+  function updateBodyNavLock() {
+    const isMobileNavOpen = mobileNav && mobileNav.classList.contains('open');
+    const isStickyNavOpen = stickyNav && stickyNav.classList.contains('open');
+    if (isMobileNavOpen || isStickyNavOpen) {
+      document.body.classList.add('nav-open');
+    } else {
+      document.body.classList.remove('nav-open');
+    }
+  }
 
-  // Close mobile nav on link click
-  mobileNav.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      menuBtn.classList.remove('active');
-      mobileNav.classList.remove('open');
+  if (menuBtn && mobileNav) {
+    menuBtn.addEventListener('click', function() {
+      menuBtn.classList.toggle('active');
+      mobileNav.classList.toggle('open');
+      updateBodyNavLock();
     });
-  });
+
+    mobileNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        menuBtn.classList.remove('active');
+        mobileNav.classList.remove('open');
+        updateBodyNavLock();
+      });
+    });
+  }
 
   // Smooth scroll
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -640,12 +666,14 @@
       stickyMenuBtn.addEventListener('click', function() {
         stickyMenuBtn.classList.toggle('active');
         stickyMobileNav.classList.toggle('open');
+        updateBodyNavLock();
       });
 
       stickyMobileNav.querySelectorAll('a').forEach(link => {
         link.addEventListener('click', () => {
           stickyMenuBtn.classList.remove('active');
           stickyMobileNav.classList.remove('open');
+          updateBodyNavLock();
         });
       });
     }
@@ -662,6 +690,7 @@
         stickyHeader.classList.remove('is-visible');
         if (stickyMobileNav) stickyMobileNav.classList.remove('open');
         if (stickyMenuBtn) stickyMenuBtn.classList.remove('active');
+        updateBodyNavLock();
       }
       ticking = false;
     }
@@ -720,16 +749,41 @@
     if (!track || !prevBtn || !nextBtn || !dotsContainer) return;
 
     var slides = track.querySelectorAll('.slider-slide');
-    var dots = dotsContainer.querySelectorAll('.slider-dot');
     var current = 0;
-    var total = slides.length;
+
+    function getCardsPerPage() {
+      return window.innerWidth >= 768 ? 3 : 1;
+    }
+
+    function getTotalPages() {
+      return Math.ceil(slides.length / getCardsPerPage());
+    }
+
+    function renderDots() {
+      dotsContainer.innerHTML = '';
+      var totalPages = getTotalPages();
+      for (var i = 0; i < totalPages; i++) {
+        (function(index) {
+          var dot = document.createElement('button');
+          dot.className = 'slider-dot' + (index === current ? ' active' : '');
+          dot.setAttribute('data-index', index);
+          dot.setAttribute('aria-label', 'Go to slide ' + (index + 1));
+          dot.addEventListener('click', function() {
+            goTo(index);
+          });
+          dotsContainer.appendChild(dot);
+        })(i);
+      }
+    }
 
     function goTo(index) {
-      if (index < 0) index = total - 1;
-      if (index >= total) index = 0;
+      var totalPages = getTotalPages();
+      if (index < 0) index = totalPages - 1;
+      if (index >= totalPages) index = 0;
       current = index;
       track.style.transform = 'translateX(-' + (current * 100) + '%)';
 
+      var dots = dotsContainer.querySelectorAll('.slider-dot');
       dots.forEach(function(dot, i) {
         dot.classList.toggle('active', i === current);
       });
@@ -743,18 +797,10 @@
       goTo(current + 1);
     });
 
-    dots.forEach(function(dot) {
-      dot.addEventListener('click', function() {
-        goTo(parseInt(dot.getAttribute('data-index'), 10));
-      });
-    });
-
-    // Optional: auto-advance every 6 seconds
     var autoTimer = setInterval(function() {
       goTo(current + 1);
     }, 6000);
 
-    // Pause auto-advance on hover
     var sliderEl = track.closest('.testimonials-slider');
     if (sliderEl) {
       sliderEl.addEventListener('mouseenter', function() {
@@ -766,6 +812,39 @@
         }, 6000);
       });
     }
+
+    // Touch / Swipe support
+    var startX = 0;
+    var distX = 0;
+
+    track.addEventListener('touchstart', function(e) {
+      startX = e.touches[0].clientX;
+      distX = 0;
+    }, { passive: true });
+
+    track.addEventListener('touchmove', function(e) {
+      distX = e.touches[0].clientX - startX;
+    }, { passive: true });
+
+    track.addEventListener('touchend', function() {
+      if (distX < -40) {
+        goTo(current + 1);
+      } else if (distX > 40) {
+        goTo(current - 1);
+      }
+    });
+
+    window.addEventListener('resize', function() {
+      var totalPages = getTotalPages();
+      if (current >= totalPages) {
+        current = totalPages - 1;
+      }
+      renderDots();
+      goTo(current);
+    });
+
+    renderDots();
+    goTo(0);
   })();
 </script>
 

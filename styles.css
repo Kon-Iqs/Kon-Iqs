@@ -169,10 +169,12 @@ img {
 
 
 /* ───────────────────── HEADER ───────────────────── */
+/* ───────────────────── HEADER ───────────────────── */
 .site-header {
   position: relative;
   background: #ffffff;
   border-bottom: 1px solid oklch(0.92 0.006 250);
+  z-index: 100;
 }
 
 .sticky-header {
@@ -206,6 +208,8 @@ img {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
+  position: relative;
+  z-index: 101;
 }
 
 .header-logo {
@@ -281,7 +285,8 @@ img {
   border: none;
   cursor: pointer;
   padding: 8px;
-  z-index: 60;
+  position: relative;
+  z-index: 110;
 }
 
 .mobile-menu-btn span {
@@ -305,30 +310,96 @@ img {
   transform: translateY(-7px) rotate(-45deg);
 }
 
-/* Mobile nav dropdown */
+/* Fullscreen Mobile nav overlay with smooth enter and exit transitions */
 .mobile-nav {
-  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  z-index: 95;
+  display: flex;
   flex-direction: column;
-  padding: 16px 20px 24px;
-  gap: 4px;
-  border-top: 1px solid oklch(0.92 0.006 250);
+  align-items: center;
+  justify-content: center;
+  padding: 90px 24px 40px;
+  gap: 8px;
+  overflow-y: auto;
+  box-sizing: border-box;
+
+  /* Animation state (hidden by default) */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-16px) scale(0.98);
+  pointer-events: none;
+  transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              visibility 0.35s ease;
 }
 
 .mobile-nav.open {
-  display: flex;
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
 }
 
-.mobile-nav a {
+body.nav-open {
+  overflow: hidden;
+}
+
+.mobile-nav a:not(.btn) {
   display: block;
-  padding: 12px 0;
-  font-size: 16px;
-  font-weight: 500;
-  color: oklch(0.32 0.012 250);
-  border-bottom: 1px solid oklch(0.95 0.006 250);
+  width: 100%;
+  max-width: 320px;
+  text-align: center;
+  padding: 16px 20px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #131F36;
+  text-decoration: none;
+  border-bottom: 1px solid oklch(0.93 0.006 250);
+  transition: color 0.2s ease, transform 0.2s ease;
 }
 
-.mobile-nav a:last-of-type {
+.mobile-nav a:not(.btn):hover {
+  color: #1A2B47;
+  transform: translateY(-1px);
+}
+
+.mobile-nav a:last-of-type:not(.btn) {
   border-bottom: none;
+}
+
+/* Fixed button inside mobile menu: white visible text and generous padding */
+.mobile-nav .btn,
+.mobile-nav a.btn {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 36px !important;
+  font-size: 17px !important;
+  font-weight: 600 !important;
+  color: #ffffff !important;
+  background: #131F36 !important;
+  border-radius: 999px !important;
+  margin-top: 18px;
+  border-bottom: none !important;
+  width: auto !important;
+  box-shadow: 0 4px 20px rgba(19, 31, 54, 0.22);
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mobile-nav .btn:hover,
+.mobile-nav a.btn:hover {
+  background: #1C2E4A !important;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(19, 31, 54, 0.3);
 }
 
 
@@ -848,14 +919,27 @@ img {
 .slider-slide {
   flex: 0 0 100%;
   min-width: 0;
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 24px;
+  padding: 0 4px;
+  box-sizing: border-box;
 }
 
 @media (min-width: 768px) {
   .slider-slide {
-    grid-template-columns: repeat(3, 1fr);
+    flex: 0 0 33.333333%;
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 599px) {
+  .testimonials-slider {
+    gap: 6px;
+  }
+  .slider-arrow {
+    width: 36px;
+    height: 36px;
+  }
+  .slider-arrow .material-symbols-outlined {
+    font-size: 20px;
   }
 }
 
@@ -930,6 +1014,8 @@ img {
   display: flex;
   flex-direction: column;
   gap: 24px;
+  height: 100%;
+  box-sizing: border-box;
 }
 
 .testimonial-card blockquote {
